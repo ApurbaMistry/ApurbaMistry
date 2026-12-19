@@ -45,8 +45,8 @@ Submitted to the *International Journal on Document Analysis and Recognition (IJ
 
 ## Connect with me
 
-* LinkedIn: https://linkedin.com/in/YOUR-LINKEDIN
-* GitHub: https://github.com/ApurbaMistry
+* LinkedIn: [https://linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/apurbamistry)
+* GitHub: [https://github.com/ApurbaMistry](https://github.com/ApurbaMistry)
 * Email: [apurba.mistry5678@gmail.com](mailto:apurba.mistry5678@gmail.com)
 
 Thanks for stopping by.
